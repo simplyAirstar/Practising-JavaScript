@@ -1,0 +1,324 @@
+
+/*General Styling*/
+*{
+margin: 0;
+padding: 0;
+}
+
+.body{
+ height: 100vh;
+ width: 100%;
+ box-sizing: border-box;
+ background-color: linear-gradient(135deg, #80b8a9, #5b548a);
+}
+
+h2{
+ color: white;
+ font-family: arial 'poppins';
+ font-size: 2rem;
+}
+
+/*Nav Section*/
+.navtoggle{
+ background-color: #1e3a8a;
+ height: 6rem;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+
+.companyLogo{
+ display: flex;
+ padding: 0 1rem;
+ gap: 1rem;
+ align-items: center;
+}
+
+.right-section{
+ display: flex;
+ padding-right: 2.5rem;
+ gap: 2rem;
+ }
+
+.admin-section{
+ display: flex;
+ align-items: center;
+ gap: 0.8rem;
+}
+
+.icon{
+ width: 2.2rem;
+}
+
+.profile-image{
+ width: 2.3rem;
+ height: 2.5rem;
+ border: none;
+ border-radius: 50%;
+ background-color: transparent;
+}
+
+.users{
+outline: none;
+text-decoration: none;
+border: none;
+background-color: #1e3a8a;
+color: #fff;
+font-size: 1rem;
+font-family: 'poppins';
+padding-right: 0.5cm;
+}
+
+.main{
+display: flex;
+}
+
+aside{
+display: flex;
+flex-direction: column;
+padding-top: 1rem;
+background-color: #edf0f7;
+width: 300px;
+}
+
+a{
+text-decoration: none;
+}
+
+.sidebar-link{
+display: flex;
+justify-content: center;
+gap: 1rem;
+align-items: center;
+padding-top: 0.9cm;
+}
+
+/*Dashboard section*/
+.dashboard{
+display: flex;
+flex-direction: column;
+padding: 1rem;
+flex-wrap: wrap;
+}
+
+h3{
+color: black;
+font-size: 2rem;
+}
+
+.cards-section{
+ margin-top: 1rem;
+ display: flex;
+ flex-flow: wrap;
+}
+
+.card{
+ display: flex;
+ border-radius: 5px;
+ margin: 0.7rem;
+ padding: 0.2cm;
+ align-items: center;
+ gap: 1rem;
+ background-color: #fff;
+ border: 1px solid gray;
+ box-shadow: 0 3px 10px gray;
+ width: 2.5in;
+}
+
+.employee-icon{
+ padding: 0px  0.3cm;
+ margin-top: -2rem;
+ height: 3rem;
+ border-radius: 8px;
+}
+
+.totalEmployees{
+ border-top: #1e3a8a 3px solid;
+ background-color: rgb(219, 238, 245);
+}
+
+.cardDetails{
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+
+.dashboardArrow{
+ width: 1.4rem;
+}
+
+h4{
+ color: black;
+ font-size: 2.2rem;
+ font-family: sans-serif;
+}
+
+p{
+ margin: 2px 1px;
+ padding: 2px 0px;
+ font-size: 1rem;
+ font-family: arial, sans-serif;
+ font-weight: 300;
+ color: black;
+}
+
+.dashBoardp{
+ padding-top: 8px;
+ color: rgb(117, 175, 31);
+ font-size: 0.9rem;
+}
+
+.department{
+ background-color: rgba(210, 250, 149, 0.884);
+}
+
+.active{
+ background-color: rgb(202, 224, 202);
+}
+
+.inactive{
+ background-color: rgb(233, 170, 170);
+ text-decoration: none;
+}
+
+.dashBoardpara{
+color: black;
+font-size: 0.9rem;
+padding-top: 8px;
+}
+
+/*Department and search section*/
+.searchform{
+display: grid;
+grid-template-columns: 900px 1fr;
+margin-top: 2rem;
+}
+
+.search{
+background-color: #edf0f7;
+border-radius: 4px;
+box-shadow: 1px 0px 2px 1px rgb(206, 198, 198);
+padding: 0.5cm;
+}
+
+.inputDepartment{
+display: flex;
+justify-content: space-between;
+}
+
+#searchInput{
+width: 10cm;
+height: 1cm;
+outline: none;
+border: 1px solid rgb(204, 202, 202);
+align-items: center;
+background-color: #fff;
+box-shadow: 1px 2px 2px rgba(216, 208, 208, 0.822);
+border-radius: 3px;
+}
+
+input::placeholder{
+ font-family: 'poppins';
+ font-size: 1.2rem;
+ color: rgb(136, 135, 135);
+}
+
+select{
+outline: none;
+width: 5cm;
+height: 1.2cm;
+color: rgb(136, 135, 135);
+font-size: 1rem;
+border: 1px solid rgb(204, 202, 202);
+box-shadow: 1px 2px 2px rgba(216, 208, 208, 0.822);
+}
+
+table{
+display: flex;
+margin-top: 1rem;
+justify-content: space-between;
+}
+
+th, td{
+padding-left: 1.2rem;
+padding-top: 0.5rem;
+font-size: 1rem;
+color: black;
+}
+
+.btn-img{
+display: flex;
+gap: 0.3cm;
+}
+
+.form{
+background-color: #edf0f7;
+border-radius: 4px;
+box-shadow: 1px 0px 2px 1px rgb(206, 198, 198);
+padding: 0.5cm;
+margin-left: 0.7cm;
+}
+
+.formsec{
+margin-top: 0.6cm;
+}
+
+.formsec input{
+height: 1cm;
+width: 10cm;
+outline: none;
+border-radius: 4px;
+}
+
+label{
+color: black;  
+font-size: 1rem;  
+}
+
+.select{
+width: 10.1cm;
+border-radius: 4px;
+}
+
+.btn{
+width: 13cm;
+height: 1.3cm;
+text-align: center;
+border: none;
+border-radius: 4px;
+background-color: #1e3a8a;
+}
+
+/*Slide section*/
+.main-container{
+position: relative;
+overflow: hidden;
+width: 100vw;
+min-height: 100vh;
+}
+
+.slide{
+display: none;
+width: 50%;
+height: 100%;
+}
+
+.slide.active{
+display: block;
+}
+
+.arroow{
+position: absolute;
+bottom: -62%;
+transform: translateY(-50%);
+cursor: pointer;
+}
+
+.prev{left: 10px;}
+.next{right: 10px;}
+
+
+
+
+
+

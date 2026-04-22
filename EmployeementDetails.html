@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ </div>
+ <h1>Employee Management System</h1> 
+ <div id="employeesDetails">
+  <button onclick="displayEmployee()">Display Employee</button>
+  <button onclick="calculateTotalSalaries()">Calculate Total Salaries</button>
+  <button onclick="displayHREmployees()">Display HR Employees</button>
+  <button onclick="findEmployeeById(3)">Find Employee by ID 3</button>
+  <button onclick="findSpecialization('JavaScript')">Find Specialization</button>
+ </div> 
+
+ <div class="main-container">
+    <div class="slides-wrapper">
+     <section class="slide active">page 1</section>
+     <section class="slide">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique nobis fuga ea libero dolorum, sit eos rem! Officiis quis quo, non optio placeat quod ipsam quos dolor. Itaque odit accusamus dolores minus vero. Quisquam blanditiis, perspiciatis est voluptatem animi accusamus dolores iste eaque. Perspiciatis iusto itaque cupiditate, aperiam delectus repudiandae?</section>
+     <section class="slide">page 3</section>
+    </div>
+
+    <!--Navigation arrow-->
+    <button class="arrow prev" onclick="changeSlide(-1)"> &#10094;</button>
+    <button class="arrow next" onclick="changeSlide(1)">&#10095;</button>
+ </div>
+
+ <style>
+  .main-container{
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  }
+
+  .slide{
+  display: none;
+  width: 100%;
+  height: 100%;
+  }
+
+  .slide.active{
+  display: block;
+  }
+
+  .arrow{
+   position: absolute;
+   top: 50%;
+   transform: translateY(-50%);
+   cursor: pointer;
+  }
+
+  .prev {left: 10px;}
+  .next {right: 10px;}
+ </style>
+
+ <script>
+  let currentSlideIndex = 0;
+  const slides = document.querySelectorAll('.slide');
+
+  function changeSlide(direction) {
+  //Hides current slide
+  slides[currentSlideIndex].classList.remove('active');
+
+  //Calculate new slide index
+  currentSlideIndex += direction;
+
+  //Loop back if at start/end
+  if (currentSlideIndex >= slides.lenght) currentSlideIndex = 0;
+  if (currentSlideIndex < 0) currentSlideIndex = slides.length - 1;
+
+  //Show new slide
+  slides[currentSlideIndex].classList.add('active');
+  }
+ </script>
+</body>
+</html>

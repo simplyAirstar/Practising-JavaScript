@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard</title>
+    <link rel="stylesheet" href="Dashboard.css">
+    <link rel="stylesheet" href="DashboardMediaqueries.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css" integrity="sha512-M5Kq4YVQrjg5c2wsZSn27Dkfm/2ALfxmun0vUE3mPiJyK53hQBHYCVAtvMYEC7ZXmYLg8DVG4tF8gD27WmDbsg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+ <div class="app">
+ <nav id="desktop-nav">
+  <div class="companyLogo">
+   <img src="assets/group.svg" alt="" class="icon">
+    <h2>Employee Manager</h2>
+  </div>
+
+  <div class="right-section">
+   <img src="assets/moon.svg" alt="" class="icon">
+   <img src="assets/notification.svg" alt="" class="icon">
+
+   <div class="admin-section">
+    <img src="assets/man2.jpg" alt="" class="profile-image">
+    <select name="users" id="users">
+     <option value="">Admin User</option>
+    </select>
+   </div>
+  </div>
+ </nav>
+
+ <nav id="hamburger-nav">
+  <div class="hamburger-menu">
+   <div class="hamburger-icon" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+   </div>
+
+   <div class="menu-links">
+    
+    <div class="sidebar-link">
+     <img src="assets/add.svg" alt="">
+      <a href="">
+      <div>Add Employee</div>
+     </a>   
+    </div>
+
+     <div class="sidebar-link">
+     <img src="assets/departmentSide.svg" alt="">
+      <a href="">
+      <div>Departments</div>
+     </a>   
+    </div>
+
+    <div class="sidebar-link">
+     <img src="assets/home.svg" alt="">
+      <a href="">
+      <div>Dashboard</div>
+     </a>   
+    </div>
+
+    <div class="sidebar-link">
+     <img src="assets/groupBlue.svg" alt="">
+      <a href="">
+      <div class="employee">Employees</div>
+     </a>   
+    </div>
+
+    <div class="sidebar-link">
+     <img src="assets/settings.svg" alt="">
+      <a href="">
+      <div class="settings">Settings</div>
+     </a>   
+    </div>
+
+    <div class="sidebar-link">
+     <img src="assets/logout.svg" alt="">
+       <a href="">
+      <div class="logout">Logout</div>
+     </a>   
+    </div>
+
+   </div>
+  </div>
+  <div class="logo"><h2>Employee Manager</h2></div>
+
+  <div id="admin-section" class="admin-section">
+    <img src="assets/man1.jpg" alt="Profile Image" class="profile-image">
+    <select name="users" id="users" class="users">
+     <option value="">Admin User</option>
+    </select>
+   </div>
+ </nav>
+
+<div class="main">
+ <header class="dashboard">
+  <h3>Dashboard</h3>
+  <p>Overview of your Organization</p>
+ </header>
+
+ <!--Dashboard Cards-->
+ <section class="cards-section">
+  <div class="card">
+   <img src="assets/groupBlue.svg" alt="Group" class="icon employee-icon totalEmployees">
+    <div class="card-details">
+     <h4>24</h4>
+     <p>Total Employees</p>
+     <div class="cardDetails">
+      <img src="assets/arrowupward.svg" alt="Arrow" class="dashboardArrow">
+      12%<p class="dashBoardp"> from last month</p>
+     </div>
+    </div>
+  </div>
+
+  <div class="card">
+   <img src="assets/groupBlue.svg" alt="Group" class="icon employee-icon department">
+    <div class="card-details">
+     <h4>6</h4>
+     <p>Department</p>
+     <div class="cardDetails">
+      <img src="assets/remove.svg" alt="Arrow" class="dashboardArrow">
+      <p class="dashBoardpara">No Changes</p>
+     </div>
+    </div>
+  </div>
+
+  <div class="card">
+   <img src="assets/person.svg" alt="Group" class="icon employee-icon active">
+    <div class="card-details">
+     <h4>20</h4>
+     <p>Active Employees</p>
+     <div class="cardDetails">
+      <img src="assets/arrowupward.svg" alt="Arrow" class="dashboardArrow">
+      5%<p class="dashBoardp">from last month</p>
+     </div>
+    </div>
+  </div>
+
+  <div class="card">
+   <img src="assets/personCancle.svg" alt="Group" class="icon employee-icon inactive">
+    <div class="card-details">
+     <h4>4</h4>
+     <p>Inactive Employee</p>
+     <div class="cardDetails">
+      <img src="assets/arrowDownward.svg" alt="Arrow" class="dashboardArrow">
+      2%<p class="dashBoardp">from last month</p>
+     </div>
+    </div>
+  </div>
+ </section>
+
+ <!--Content-->
+ <section class="content tableForm-class">
+  <div class="searchform">
+   <div class="inputDepartment">
+    <div id="search-container">
+     <img src="assets/search.png" alt="">
+     <input type="text" placeholder="Search by name, email or department...">
+    </div>
+
+    <div class="departmentDropDown">
+     <div class="departDrop">
+      <select name="departments" class="department-select">
+       <option value="" selected>All Departments</option>
+       <option value="IT">IT</option>
+       <option value="Finance">Finance</option>
+       <option value="HR">HR</option>
+       <option value="Marketing">Marketing</option>
+       <option value="Sales">Sales</option>
+      </select>
+     </div>
+    </div>
+   </div>
+  
+
+ <!--Table-->
+ <div class="table-section desktopTable">
+  <h3>Employee List</h3>
+  <table>
+    <thead>
+     <tr class="tableHead">
+      <th>ID</th>
+      <th>Name</th>
+      <th>Department</th>
+      <th>Role</th>
+      <th>Email</th>
+      <th>Status</th>
+      <th>Actions</th>
+     </tr>
+ 
+      <tr class="firstrow">
+        <td class="tablenum">1</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">John Doe</td>
+        <td>IT</td>
+        <td >SoftWare Developer</td>
+         <td>estheroluwapelumi70@gmail.com</td>
+         <td>Active</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+      
+     
+      <tr>
+       <td>2</td>
+       <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Sarah Smith</td>
+        <td>HR</td>
+        <td>HR Manager</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Active</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>3</td>
+       <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Micheal Johnson</td>
+        <td>Finance</td>
+        <td>Accountant</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Active</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>4</td>
+       <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Emily Davis</td>
+        <td>Marketing</td>
+        <td>Marketing Specialist</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Inactive</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>5</td>
+       <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">David Brown</td>
+        <td>IT</td>
+        <td>System Administrator</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Active</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>6</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Jessica Wilson</td>
+        <td>Sales</td>
+        <td>Sales Executive</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Inactive</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>7</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Sophia Andrew</td>
+        <td>Marketing</td>
+        <td>Content Creator</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Active</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>8</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Joseph Williams</td>
+        <td>HR</td>
+        <td>HR Manager</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>inactive</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>9</td>
+       <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Alien Davis</td>
+        <td>Marketing</td>
+        <td>Marketing Specialist</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Active</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>10</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">David Clara</td>
+        <td>Marketing</td>
+        <td>Marketing Specialist</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Active</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+     
+      <tr>
+        <td>11</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Esther Jones</td>
+        <td>IT</td>
+        <td>SoftWare Developer</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Inactive</td>
+        <td class="btn-img">
+         <button><img src="assets/edit.svg" alt="Edit"></button>
+         <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+       
+      <tr>
+       <td>12</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Lawrence Flora</td>
+        <td>HR</td>
+        <td>HR Manager</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Active</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>13</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Micheal Johnson</td>
+        <td>Finance</td>
+        <td>Accountant</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Active</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>14</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Mary Mark</td>
+        <td>Marketing</td>
+        <td>Marketing Specialist</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Inactive</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>15</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">John Esther</td>
+        <td>IT</td>
+        <td>System Administrator</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Active</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>16</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Jessica Wilson</td>
+        <td>Sales</td>
+        <td>Sales Executive</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Inactive</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>17</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Andrew Davis</td>
+        <td>Marketing</td>
+        <td>Content Creator</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Active</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>18</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">John Dam</td>
+        <td>HR</td>
+        <td>HR Manager</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>inactive</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>19</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Alex David</td>
+        <td>Marketing</td>
+        <td>Marketing Specialist</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Active</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+
+      <tr>
+       <td>20</td>
+        <td class="nameImage"><img src="assets/man2.jpg" alt="Man" class="table-images">Sarah smith</td>
+        <td>Marketing</td>
+        <td>Marketing Specialist</td>
+        <td>estheroluwapelumi70@gmail.com</td>
+        <td>Active</td>
+        <td class="btn-img">
+        <button><img src="assets/edit.svg" alt="Edit"></button>
+        <button><img src="assets/delete.svg" alt="Delete"></button>
+        </td>
+      </tr>
+    </thead>
+  </table>
+ </div>
+
+</div>
+
+<div class="MobileTable">
+<div class="imgNameRole">
+ <div>
+ <div class="imgDiv">
+  <img src="assets/man1.jpg" alt="" class="mobileProfile">
+   <p>John Doe</p>
+ </div>
+
+
+  <div class="it">
+    <p>IT</p>
+    <p> &bull;</p>
+    <p>Software Developer</p>
+  </div>
+ </div>
+
+ 
+
+ <div class="action">
+ <p class="activeMobile">Active</p>
+ <button><img src="assets/edit.svg" alt="" class="actionBTN"></button>
+ <button><img src="assets/delete.svg" alt="" class="actionBTN"></button>
+ </div>
+</div>
+</div>
+
+ <!--Form Section-->
+ <div class="form">
+  <h3 class="addEmployee">Add Employee</h3>
+   <form action="" class="formsec">
+     <label for="name">Name</label><br/>
+     <input type="text" placeholder="Enter full name"><br/><br/>
+
+     <label for="email">Email</label><br/>
+    <input type="email" placeholder="Enter email address"><br/><br/>
+
+    <label for="name">Phone</label><br/>
+    <input type="number" placeholder="Enter phone number"><br/><br/>
+
+    <label for="name">Department</label><br/>
+    <select name="department" id="department" class="select department-select">
+     <option value="" selected>Select Departments</option>
+     <option value="IT">IT</option>
+     <option value="Finance">Finance</option>
+     <option value="HR">HR</option>
+     <option value="Marketing">Marketing</option>
+     <option value="Sales">Sales</option>
+    </select><br/><br/>
+
+    <label for="name">Role</label><br/>
+    <input type="text" placeholder="Enter role / position"><br/><br/>
+
+    <label for="name">Salary</label><br/>
+    <input type="number" placeholder="Enter Salary" ><br/><br/>
+
+    <label for="name">Status</label><br/>
+    <select name="status" id="status" class="select department-select">
+     <option value="">Select Status</option>
+     <option value="Active">Active</option>
+     <option value="Inactive">Inactive</option>
+     <option value="On Leave">On Leave</option>
+     <option value="Resigned">Resigned</option>
+     <option value="Terminated">Terminated</option>
+     <option value="Retired">Retired</option>
+     <option value="Probation">Probation</option>
+     <option value="Contract">Contract</option>
+    </select><br/><br/>
+
+    <button class="formbtn" value="Submit">
+     <a href="">
+        <img src="assets/add.svg" alt="">
+        <h6>Add Employee</h6>
+        </a>
+    </button>
+    </form>
+ </div>
+ </section>
+</div>
+</div>
+
+<script src="Dashboard.js"></script>
+</body>
+</html>
